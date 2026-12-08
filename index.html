@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A simple reference page for practising Git commands and GitHub Actions.">
+  <title>Git &amp; Actions Practice</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Git practice home">git<span>.</span>practice</a>
+    <p>A little practice, one commit at a time.</p>
+  </header>
+
+  <main>
+    <section class="intro" aria-labelledby="page-title">
+      <p class="eyebrow">YOUR HANDS-ON CHEAT SHEET</p>
+      <h1 id="page-title">Build good <span>Git habits.</span></h1>
+      <p>Try these everyday commands, then let GitHub Actions run checks whenever you push.</p>
+    </section>
+
+    <section class="practice-grid" aria-label="Git and GitHub Actions practice">
+      <article class="card">
+        <div class="card-heading">
+          <span class="step">01</span>
+          <div>
+            <p class="eyebrow">THE EVERYDAY FLOW</p>
+            <h2>Git commands</h2>
+          </div>
+        </div>
+        <p class="card-copy">Check your changes, save a snapshot, and share it with your team.</p>
+        <ul class="command-list">
+          <li><span>See what changed</span><code>git status</code></li>
+          <li><span>Stage your files</span><code>git add .</code></li>
+          <li><span>Save a commit</span><code>git commit -m "Add practice page"</code></li>
+          <li><span>Send it to GitHub</span><code>git push</code></li>
+        </ul>
+      </article>
+
+      <article class="card actions-card">
+        <div class="card-heading">
+          <span class="step">02</span>
+          <div>
+            <p class="eyebrow">AUTOMATE YOUR CHECKS</p>
+            <h2>GitHub Actions</h2>
+          </div>
+        </div>
+        <p class="card-copy">A workflow is a set of steps GitHub runs for you when an event happens.</p>
+        <div class="workflow">
+          <div><span class="workflow-icon">↗</span><span><strong>Event</strong><small>You push a change</small></span></div>
+          <span class="flow-line" aria-hidden="true"></span>
+          <div><span class="workflow-icon">⚙</span><span><strong>Workflow</strong><small>Checks run automatically</small></span></div>
+          <span class="flow-line" aria-hidden="true"></span>
+          <div><span class="workflow-icon success">✓</span><span><strong>Result</strong><small>Review the run in Actions</small></span></div>
+        </div>
+        <p class="tip"><strong>Try next:</strong> Add a workflow file under <code>.github/workflows/</code>.</p>
+      </article>
+    </section>
+
+    <section class="next-step" aria-label="Practice task">
+      <span class="checkmark" aria-hidden="true">✓</span>
+      <p><strong>Your next step</strong><br>Make a small edit, commit it, and push it to your repository.</p>
+      <code>git log --oneline</code>
+    </section>
+  </main>
+
+  <footer>
+    <p>Keep experimenting. Every commit is progress.</p>
+  </footer>
+</body>
+</html>
