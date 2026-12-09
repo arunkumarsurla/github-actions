@@ -209,18 +209,3 @@ code {
   display: block;
 }
 
-.workflow strong {
-  font-size: 0.72rem;
-}
-
-
-
-  .next-step {
-    align-items: flex-start;
-    flex-wrap: wrap;
-  }
-
-  .next-step > code {
-    margin-left: 48px;
-  }
-}
